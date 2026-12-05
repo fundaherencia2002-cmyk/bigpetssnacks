@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Principal -->
+  <title>Big Pets® Colombia | Snacks y Comida de Camarón para Perros y Gatos - 100% Natural e Hipoalergénico</title>
+  <meta name="description" content="Primer snack 100% camarón marino deshidratado para perros y gatos en Colombia. Proteína monoproteica hipoalergénica sin pollo ni granos. Precios de lanzamiento y distribución a Pet Shops." />
+  <meta name="keywords" content="snacks para perros colombia, comida para perros bogota, snack para perros alergicos al pollo, snacks hipoalergenicos perros, premios de camaron para gatos, treats naturales colombia, big pets snacks" />
+  <meta name="author" content="Big Pets Colombia" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://bigpetssnacks.com/" />
+
+  <!-- Open Graph para Compartir en WhatsApp y Redes Sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bigpetssnacks.com/" />
+  <meta property="og:title" content="Big Pets® | Snacks 100% Camarón Marino para Perros y Gatos" />
+  <meta property="og:description" content="El premio marino más puro y saludable. 0% pollo, 0% harinas. Descubre nuestros precios de lanzamiento y envíos a toda Colombia." />
+  <meta property="og:image" content="https://bigpetssnacks.com/hero-tres-empaques-bodegon.jpg" />
+  <meta property="og:site_name" content="Big Pets Colombia" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Big Pets® | Snacks de Camarón para Perros y Gatos" />
+  <meta name="twitter:description" content="Snacks monoproteicos de camarón marino deshidratado. Hipoalergénico y con Omega 3 natural." />
+  <meta name="twitter:image" content="https://bigpetssnacks.com/hero-tres-empaques-bodegon.jpg" />
+
+  <!-- Datos Estructurados Schema.org para Google (SEO Rich Snippets) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Big Pets Colombia",
+        "url": "https://bigpetssnacks.com/",
+        "logo": "https://bigpetssnacks.com/hero-tres-empaques-bodegon.jpg",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+57-318-354-4095",
+          "contactType": "sales",
+          "areaServed": "CO",
+          "availableLanguage": "Spanish"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Snack de Camarón para Gatos Big Pets 30g",
+        "description": "Snack 100% camarón marino puro para gatos. Monoproteico, hipoalergénico y sin aditivos.",
+        "brand": { "@type": "Brand", "name": "Big Pets" },
+        "offers": {
+          "@type": "Offer",
+          "price": "8000",
+          "priceCurrency": "COP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://bigpetssnacks.com/#productos"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Snack de Camarón para Perros Big Pets 60g",
+        "description": "Snack hipoalergénico para perros. Ideal para alérgicos al pollo con Omega 3 natural.",
+        "brand": { "@type": "Brand", "name": "Big Pets" },
+        "offers": {
+          "@type": "Offer",
+          "price": "14000",
+          "priceCurrency": "COP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://bigpetssnacks.com/#productos"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Snack de Camarón para Perros Big Pets 100g",
+        "description": "Snack de camarón marino deshidratado presentación familiar de 100 gramos para perros.",
+        "brand": { "@type": "Brand", "name": "Big Pets" },
+        "offers": {
+          "@type": "Offer",
+          "price": "19000",
+          "priceCurrency": "COP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://bigpetssnacks.com/#productos"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Por qué el camarón deshidratado es apto para perros con alergias?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Porque es una proteína marina limpia y monoproteica, libre de pollo, harinas de trigo y gluten, que son los principales detonantes de dermatitis y problemas estomacales en mascotas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuáles son los precios de los snacks Big Pets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los precios de lanzamiento al público son: Comida para Gatos 30g a $8.000 COP, Comida Perro 60g a $14.000 COP y Comida para Perros 100g a $19.000 COP."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .hero-ocean {
+      background: radial-gradient(circle at 20% 20%, #1e3a8a 0%, #0f172a 100%);
+    }
+    .badge-gold {
+      background: linear-gradient(135deg, #d97706 0%, #f59e0b 50%, #fbbf24 100%);
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .pulse-wa {
+      animation: pulse-ring 2s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Barra Superior de Noticia Comercial -->
+  <div class="bg-amber-400 text-slate-950 text-xs sm:text-sm py-2 px-4 text-center font-extrabold tracking-wide">
+    🦐 LANZAMIENTO EXCLUSIVO EN COLOMBIA • Primer Snack 100% Camarón Marino Deshidratado • Hipoalergénico y Monoproteico
+  </div>
+
+  <!-- Encabezado / Navegación -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-black text-2xl shadow-md">
+          🐾
+        </div>
+        <div>
+          <span class="text-xl font-black tracking-tight text-slate-950 block leading-none">Big Pets®</span>
+          <span class="text-xs text-blue-700 font-bold uppercase tracking-wider">Línea Marina • Colombia</span>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#beneficios" class="hover:text-blue-600 transition">Beneficios</a>
+        <a href="#productos" class="hover:text-blue-600 transition">Precios de Lanzamiento</a>
+        <a href="#distribucion" class="text-blue-700 font-extrabold hover:text-blue-800 transition">Canal Mayorista (Pet Shops)</a>
+        <a href="#contacto" class="hover:text-blue-600 transition">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/573183544095?text=%C2%A1Hola!%20Quiero%20informaci%C3%B3n%20sobre%20Big%20Pets%20Camar%C3%B3n" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2.5 rounded-xl shadow-md transition flex items-center gap-2 text-xs sm:text-sm">
+          <span>📲</span> <span>WhatsApp: 318 354 4095</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Principal -->
+  <section class="hero-ocean text-white relative overflow-hidden py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/40 text-blue-200 text-xs font-bold">
+          <span class="badge-gold text-slate-950 px-2 py-0.5 rounded-full text-[11px] font-black">NUEVO</span>
+          <span>100% Camarón Marino Seleccionado • Calidad BPM</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+          La recompensa marina más pura que tu perro y gato devoran al instante
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+          Olvida los premios llenos de harinas, gluten y conservantes artificiales. <strong>Big Pets®</strong> es camarón real deshidratado lentamente, monoproteico e hipoalergénico. La alternativa ideal para mascotas sensibles al pollo y con paladares exigentes.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#productos" class="bg-blue-600 hover:bg-blue-500 text-white font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition text-sm flex items-center gap-2">
+            🛒 Comprar con Precio de Lanzamiento
+          </a>
+          <a href="#distribucion" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl transition text-sm">
+            📦 Distribución Mayorista (Pet Shops)
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-700/60 text-xs text-slate-300">
+          <div>
+            <strong class="block text-white text-sm sm:text-base font-black">Monoproteico</strong>
+            100% Camarón seleccionado
+          </div>
+          <div>
+            <strong class="block text-white text-sm sm:text-base font-black">Hipoalergénico</strong>
+            0% Pollo, 0% Harinas, 0% Gluten
+          </div>
+          <div>
+            <strong class="block text-white text-sm sm:text-base font-black">Omega 3 Natural</strong>
+            Piel sana y pelo brillante
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagen Destacada del Producto Real -->
+      <div class="relative">
+        <div class="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-3xl border border-white/20 shadow-2xl space-y-4">
+          <img src="hero-tres-empaques-bodegon.jpg" alt="Snacks Big Pets Camarón Perros y Gatos" class="w-full h-80 sm:h-96 object-cover rounded-2xl shadow-inner bg-slate-800" />
+          <div class="bg-slate-900/90 rounded-2xl p-4 flex items-center justify-between text-xs">
+            <div>
+              <p class="font-extrabold text-white text-sm">Bolsas Doypack con Cierre Zipper y Ventana</p>
+              <p class="text-slate-400">Permite ver la frescura y el color natural del camarón</p>
+            </div>
+            <span class="badge-gold text-slate-950 font-black px-3 py-1.5 rounded-xl text-xs shrink-0 shadow">
+              Calidad 100% Premium
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demostración del Camarón Real -->
+  <section class="py-14 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="bg-slate-900 rounded-3xl p-6 sm:p-10 text-white grid md:grid-cols-2 gap-8 items-center shadow-xl">
+        <div class="space-y-4">
+          <span class="inline-block bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+            Grado Alimenticio Humano
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black">
+            Mira el producto real: Camarones enteros, limpios y crujientes
+          </h2>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            A diferencia de los premios tradicionales que muelen huesos y subproductos, aquí puedes ver y oler el camarón marino deshidratado entero. Con un aroma limpio natural y un sabor irresistible que cautiva de inmediato a perros y gatos.
+          </p>
+          <div class="grid grid-cols-2 gap-3 pt-2 text-xs">
+            <div class="bg-slate-800 border border-slate-700 p-3 rounded-xl">
+              <strong class="block text-amber-400 font-bold mb-1">🐾 Perros Exigentes</strong>
+              Aceptación inmediata en razas pequeñas, medianas y grandes.
+            </div>
+            <div class="bg-slate-800 border border-slate-700 p-3 rounded-xl">
+              <strong class="block text-amber-400 font-bold mb-1">🐱 Gatos Exigentes</strong>
+              Textura crujiente que despierta su instinto carnívoro natural.
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="camaron-deshidratado-plato.jpg" alt="Camarón deshidratado Big Pets en primer plano" class="w-full h-80 object-cover rounded-2xl border-2 border-slate-700 shadow-lg" loading="lazy" decoding="async" />
+        </div>
+      </div>
+
+      <!-- Galería de Experiencia Real: Degustación y Mascotas Felices -->
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm p-4 flex flex-col justify-between space-y-3">
+          <img src="perrito-curioso-camaron.jpg" alt="Perrito oliendo y disfrutando el snack de camarón" class="w-full h-64 object-cover rounded-xl shadow" loading="lazy" decoding="async" />
+          <div>
+            <h4 class="font-extrabold text-sm text-slate-900">🐶 Máxima Palatabilidad Comprobada</h4>
+            <p class="text-xs text-slate-600">Aroma marino limpio que capta la atención de la mascota en segundos.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm p-4 flex flex-col justify-between space-y-3">
+          <img src="tazon-mascota-camaron.jpg" alt="Tazón de mascota con camarón deshidratado listo para servir" class="w-full h-64 object-cover rounded-xl shadow" loading="lazy" decoding="async" />
+          <div>
+            <h4 class="font-extrabold text-sm text-slate-900">🥣 Premio Saludable para Cada Día</h4>
+            <p class="text-xs text-slate-600">Fácil de dosificar como treat de entrenamiento o sobrealimento nutritivo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios Funcionales y Nutricionales -->
+  <section id="beneficios" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-blue-600">Nutrición Funcional Pura</span>
+      <h2 class="text-3xl font-black text-slate-900">¿Por qué Elegir el Camarón Deshidratado?</h2>
+      <p class="text-sm text-slate-600">
+        El camarón deshidratado no es solo un snack delicioso: es nutrición funcional con beneficios biológicos comprobados para la salud y vitalidad.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition space-y-3">
+        <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-2xl font-bold">
+          🛡️
+        </div>
+        <h3 class="font-extrabold text-base text-slate-900">Cero Alergias</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Excelente alternativa proteica para animales alérgicos al pollo o carnes rojas. Alivia picores y caída del pelo.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition space-y-3">
+        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl font-bold">
+          ✨
+        </div>
+        <h3 class="font-extrabold text-base text-slate-900">Omega 3 y Pelo Brillante</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Ácidos grasos esenciales naturales que nutren la barrera cutánea, devuelven el brillo natural al pelaje y cuidan el corazón.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition space-y-3">
+        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-bold">
+          🦴
+        </div>
+        <h3 class="font-extrabold text-base text-slate-900">Glucosamina Natural</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Quitosana y glucosamina marina presentes de forma natural para proteger el cartílago articular en cachorros y adultos.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm hover:shadow-md transition space-y-3">
+        <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-2xl font-bold">
+          🧠
+        </div>
+        <h3 class="font-extrabold text-base text-slate-900">Minerales Clave</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Rico en Zinc, Fósforo y Yodo, micronutrientes vitales para la agilidad mental, visión y fortalecimiento inmunológico.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Productos Oficial (Con Precios de Lanzamiento Tachados) -->
+  <section id="productos" class="py-16 bg-slate-100 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="inline-block bg-amber-400 text-slate-950 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
+          🔥 OFERTA ESPECIAL DE LANZAMIENTO
+        </span>
+        <h2 class="text-3xl font-black text-slate-900">Precios Exclusivos de Venta al Público</h2>
+        <p class="text-sm text-slate-600">Aprovecha la tarifa promocional de introducción por tiempo limitado para toda Colombia.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 1. Comida para Gatos (30g) -->
+        <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 bg-rose-50 p-4 flex items-center justify-center overflow-hidden">
+              <img src="empaque-gato-30g-blanco.jpg" alt="Big Pets Comida para Gatos 30g Fondo Blanco" class="max-h-full max-w-full object-contain" loading="lazy" decoding="async" />
+              <span class="absolute top-3 left-3 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                🐱 Gatos • 30g
+              </span>
+              <span class="absolute top-3 right-3 bg-amber-400 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full shadow">
+                -33% OFF
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-black text-lg text-slate-900">Comida para Gatos (30g)</h3>
+              <p class="text-xs text-slate-600"><strong>100% Mono-ingrediente</strong>. Solo camarón marino puro deshidratado, seleccionado para el exigente paladar felino.</p>
+              <div class="bg-rose-50 border border-rose-200 p-3 rounded-xl text-xs space-y-1 text-rose-950">
+                <p><strong>Ingrediente:</strong> 100% Camarón Marino Puro.</p>
+                <p><strong>Cero aditivos:</strong> 0% Harinas, 0% Gluten, 0% Sal añadida.</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <span class="text-xs text-slate-400 line-through block font-semibold">Antes: $12.000 COP</span>
+              <div class="flex items-baseline gap-1">
+                <span class="text-2xl font-black text-rose-600">$8.000</span>
+                <span class="text-xs font-bold text-slate-500">COP</span>
+              </div>
+            </div>
+            <a href="https://wa.me/573183544095?text=%C2%A1Hola!%20Quiero%20aprovechar%20el%20Precio%20de%20Lanzamiento%20de%20Comida%20para%20Gatos%20Big%20Pets%20(30g)%20a%20$8.000" target="_blank" class="bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow transition">
+              Pedir Unidad
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Comida Perro 60 gr -->
+        <div class="bg-white border-2 border-blue-600 rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between relative">
+          <span class="absolute top-3 right-3 badge-gold text-slate-950 text-[11px] font-black px-2.5 py-1 rounded-full shadow">
+            MÁS POPULAR
+          </span>
+          <div>
+            <div class="relative h-64 bg-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <img src="empaque-perro-60g-blanco.jpg" alt="Big Pets Comida Perro 60 gr Fondo Blanco" class="max-h-full max-w-full object-contain" loading="lazy" decoding="async" />
+              <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                🐶 Perros • 60g
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-black text-lg text-slate-900">Comida Perro (60 gr)</h3>
+              <p class="text-xs text-slate-600">El tamaño ideal para adiestramiento, premio saludable diario y razas pequeñas o medianas.</p>
+              <div class="bg-slate-50 border border-slate-200 p-3 rounded-xl text-xs space-y-1 text-slate-700">
+                <p><strong>Contenido:</strong> Camarón de mar deshidratado lentamente.</p>
+                <p><strong>Beneficio:</strong> Alta proteína digestible y aroma irresistible.</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <span class="text-xs text-slate-400 line-through block font-semibold">Antes: $18.000 COP</span>
+              <div class="flex items-baseline gap-1">
+                <span class="text-2xl font-black text-blue-700">$14.000</span>
+                <span class="text-xs font-bold text-slate-500">COP</span>
+              </div>
+            </div>
+            <a href="https://wa.me/573183544095?text=%C2%A1Hola!%20Quiero%20aprovechar%20el%20Precio%20de%20Lanzamiento%20de%20Comida%20Perro%20Big%20Pets%20(60g)%20a%20$14.000" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow transition">
+              Pedir Unidad
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Comida para Perros 100 gr -->
+        <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 bg-slate-100 p-4 flex items-center justify-center overflow-hidden">
+              <img src="empaque-perro-100g-blanco.jpg" alt="Big Pets Comida para Perros 100 gr Fondo Blanco" class="max-h-full max-w-full object-contain" loading="lazy" decoding="async" />
+              <span class="absolute top-3 left-3 bg-blue-800 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                🐶 Perros • 100g
+              </span>
+              <span class="absolute top-3 right-3 bg-emerald-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full shadow">
+                MÁXIMO AHORRO
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-black text-lg text-slate-900">Comida para Perros (100 gr)</h3>
+              <p class="text-xs text-slate-600">Presentación familiar económica de alto rendimiento para perros grandes o familias multimasco.</p>
+              <div class="bg-slate-50 border border-slate-200 p-3 rounded-xl text-xs space-y-1 text-slate-700">
+                <p><strong>Uso:</strong> Máximo rendimiento por gramo para clientes habituales.</p>
+                <p><strong>Empaque:</strong> Zipper hermético que conserva la frescura.</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-0 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <span class="text-xs text-slate-400 line-through block font-semibold">Antes: $25.000 COP</span>
+              <div class="flex items-baseline gap-1">
+                <span class="text-2xl font-black text-blue-700">$19.000</span>
+                <span class="text-xs font-bold text-slate-500">COP</span>
+              </div>
+            </div>
+            <a href="https://wa.me/573183544095?text=%C2%A1Hola!%20Quiero%20aprovechar%20el%20Precio%20de%20Lanzamiento%20de%20Comida%20para%20Perros%20Big%20Pets%20(100g)%20a%20$19.000" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow transition">
+              Pedir Unidad
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección B2B: Canal Mayorista para Tiendas y Veterinarias (Con Imagen de la Caja y Tarifa de Apertura) -->
+  <section id="distribucion" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <span class="badge-gold text-slate-950 font-black px-3 py-1 rounded-full text-xs uppercase tracking-wider">
+            Canal Pet Shops, Clínicas Veterinarias y Distribuidores
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
+            Distribución Mayorista Oficial Big Pets®
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Ofrece un producto premium único en Colombia: 100% camarón deshidratado, monoproteico, con altísima rotación en mostrador y márgenes comerciales superiores para tu negocio.
+          </p>
+
+          <div class="space-y-3.5 text-sm">
+            <div class="flex items-start gap-3 bg-slate-800/80 p-3.5 rounded-2xl border border-slate-700">
+              <span class="text-amber-400 text-xl">📦</span>
+              <div>
+                <strong class="text-white block font-bold text-sm">Embalajes Oficiales en Cajas Máster</strong>
+                <span class="text-slate-400 text-xs leading-relaxed">
+                  • <strong>Comida para Gatos (30g):</strong> Caja Máster por 48 unidades.<br>
+                  • <strong>Comida Perro (60 gr):</strong> Caja Máster por 48 unidades.<br>
+                  • <strong>Comida para Perros (100 gr):</strong> Caja Máster por 24 unidades.
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 bg-slate-800/80 p-3.5 rounded-2xl border border-slate-700">
+              <span class="text-amber-400 text-xl">🧪</span>
+              <div>
+                <strong class="text-white block font-bold text-sm">Kit de Degustación Gratuito para Mostrador</strong>
+                <span class="text-slate-400 text-xs">Incluimos producto de muestra con tu primer pedido para que las mascotas lo prueben en vivo en tu local.</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 bg-slate-800/80 p-3.5 rounded-2xl border border-slate-700">
+              <span class="text-amber-400 text-xl">🏷️</span>
+              <div>
+                <strong class="text-white block font-bold text-sm">Tarifa Especial de Apertura para Distribuidores</strong>
+                <span class="text-slate-400 text-xs">Cupos de apertura con descuento preferencial sobre precio regular para nuevos puntos de venta autorizados.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de Exhibición de la Caja Oficial y Solicitud de Catálogo -->
+        <div class="bg-slate-800 border border-slate-700 rounded-3xl shadow-2xl overflow-hidden">
+          <!-- Imagen de la Caja de Distribución Real -->
+          <div class="relative h-64 bg-slate-900">
+            <img src="caja-distribucion-bigpets.jpg" alt="Caja Máster Oficial de Distribución Big Pets" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+            <span class="absolute top-4 right-4 badge-gold text-slate-950 font-black text-xs px-3 py-1 rounded-full shadow">
+              Caja Máster Oficial
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8 space-y-6">
+            <div class="space-y-2">
+              <span class="inline-block bg-blue-600/30 border border-blue-500/40 text-blue-300 text-xs font-bold px-3 py-1 rounded-full">
+                Exclusivo para Tiendas y Veterinarias
+              </span>
+              <h3 class="font-black text-xl text-white">Solicita tu Cotización Mayorista de Apertura</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Por políticas de protección a nuestros distribuidores autorizados, la lista oficial de precios mayoristas se envía por privado a comercios registrados.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <a href="https://wa.me/573183544095?text=%C2%A1Hola%20Victoria!%20Tengo%20un%20Pet%20Shop%20/%20Veterinaria%20y%20deseo%20solicitar%20la%20Tarifa%20Especial%20de%20Lanzamiento%20para%20Distribuidores%20de%20Big%20Pets" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3.5 px-6 rounded-2xl text-center block transition shadow-lg text-sm flex items-center justify-center gap-2">
+                <span>📲</span> <span>Solicitar Cotización por WhatsApp</span>
+              </a>
+              <button onclick="toggleChat()" class="w-full bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 px-4 rounded-xl text-center block transition text-xs">
+                🤖 Cotizar con nuestro Asistente Virtual
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Galería de Despacho y Logística Real -->
+      <div class="border-t border-slate-800 pt-10">
+        <div class="text-center max-w-xl mx-auto mb-8 space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Operación y Despachos</span>
+          <h3 class="text-xl sm:text-2xl font-black text-white">Logística y Embalaje Especializado Big Pets®</h3>
+          <p class="text-xs text-slate-400">Embalaje reforzado y rotulado oficial para garantizar que cada snack llegue impecable a tu mostrador.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-lg">
+            <img src="caja-distribucion-bigpets.jpg" alt="Caja máster de distribución oficial Big Pets" class="w-full h-64 object-cover" loading="lazy" decoding="async" />
+            <div class="p-4">
+              <h4 class="font-extrabold text-white text-sm">📦 Cajas Oficiales Rotuladas</h4>
+              <p class="text-xs text-slate-400 mt-1">Cajas corrugadas diseñadas para proteger la frescura y evitar el quiebre del camarón.</p>
+            </div>
+          </div>
+          <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-lg">
+            <img src="repartidor-caja-bigpets.jpg" alt="Despachos y entrega de cajas Big Pets a tiendas y veterinarias" class="w-full h-64 object-cover" loading="lazy" decoding="async" />
+            <div class="p-4">
+              <h4 class="font-extrabold text-white text-sm">🚚 Despacho Ágil a Nivel Nacional</h4>
+              <p class="text-xs text-slate-400 mt-1">Entregas puntuales para que tu negocio nunca se quede sin inventario.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de Página Institucional -->
+  <footer id="contacto" class="bg-slate-950 text-slate-400 text-xs py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div>
+        <div class="flex items-center justify-center md:justify-start gap-2">
+          <span class="text-lg">🐾</span>
+          <span class="font-extrabold text-white text-base">Big Pets® Colombia</span>
+        </div>
+        <p class="mt-1">Snacks Marinos 100% Naturales para Perros y Gatos • Línea Monoproteica</p>
+        <p class="text-[11px] text-slate-500 mt-0.5">Atención Comercial y Distribución: Victoria Granja • Colombia</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-4">
+        <a href="tel:3183544095" class="text-slate-300 hover:text-white font-semibold flex items-center gap-1.5">
+          <span>📞</span> Celular: 318 354 4095
+        </a>
+        <a href="https://wa.me/573183544095" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-xl flex items-center gap-1.5 transition shadow">
+          <span>📲</span> WhatsApp: 318 354 4095
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- AGENTE VIRTUAL INTERACTIVO Y BOTÓN WHATSAPP -->
+  <!-- ========================================== -->
+
+  <!-- Botón Flotante WhatsApp Business -->
+  <a href="https://wa.me/573183544095?text=%C2%A1Hola!%20Deseo%20informaci%C3%B3n%20sobre%20los%20snacks%20Big%20Pets" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center text-3xl shadow-2xl transition transform hover:scale-110 pulse-wa" title="Escríbenos a WhatsApp (318 354 4095)">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.668-.699c.969.585 1.961.894 2.792.894 3.179 0 5.767-2.587 5.768-5.766.002-3.18-2.585-5.78-5.768-5.78zm3.385 8.167c-.145.408-.847.781-1.183.83-.336.05-.77.067-1.242-.085-.308-.099-.705-.239-1.218-.462-2.164-.94-3.578-3.125-3.687-3.269-.108-.145-.886-1.178-.886-2.247 0-1.07.56-1.597.759-1.815.199-.219.435-.273.58-.273.146 0 .29.002.417.009.133.007.31-.05.485.372.181.436.618 1.506.672 1.616.055.109.091.237.018.382-.072.146-.109.237-.217.364-.109.128-.23.285-.328.383-.109.109-.223.228-.096.446.127.218.565.932 1.213 1.51 0 .001.001.001.002.002.833.743 1.536.972 1.754 1.081.218.109.345.091.472-.055.127-.145.545-.636.69-.854.145-.218.29-.182.49-.109.199.073 1.272.6 1.49.709.218.109.363.164.417.255.054.09.054.526-.091.934zM12 2C6.477 2 2 6.477 2 12c0 1.891.527 3.662 1.442 5.176L2 22l4.981-1.306C8.423 21.492 10.158 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18c-1.636 0-3.161-.462-4.46-1.263l-.32-.197-2.96.776.79-2.885-.21-.334C4.013 14.802 3.5 13.447 3.5 12c0-4.687 3.813-8.5 8.5-8.5s8.5 3.813 8.5 8.5-3.813 8.5-8.5 8.5z"/>
+    </svg>
+  </a>
+
+  <!-- Botón Lanzador de Asistente Virtual -->
+  <button id="chat-toggle-btn" onclick="toggleChat()" class="fixed bottom-24 right-6 z-50 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2.5 rounded-full shadow-2xl flex items-center gap-2 text-xs font-bold transition transform hover:scale-105 border-2 border-white">
+    <span>🤖 Asistente Big Pets</span>
+    <span class="w-2.5 h-2.5 bg-emerald-400 rounded-full animate-ping"></span>
+  </button>
+
+  <!-- Ventana del Asistente Virtual Inteligente -->
+  <div id="chat-window" class="fixed bottom-6 right-6 z-50 w-96 max-w-[calc(100vw-2rem)] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden hidden flex flex-col" style="height: 520px;">
+    <!-- Encabezado del Chat -->
+    <div class="bg-slate-900 text-white p-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-blue-600 flex items-center justify-center font-bold text-lg">
+          🐾
+        </div>
+        <div>
+          <h4 class="font-extrabold text-sm leading-none">Max | Asistente Big Pets®</h4>
+          <span class="text-[11px] text-emerald-400 flex items-center gap-1 font-semibold mt-0.5">
+            <span class="w-2 h-2 bg-emerald-400 rounded-full inline-block"></span> En línea para atenderte
+          </span>
+        </div>
+      </div>
+      <button onclick="toggleChat()" class="text-slate-400 hover:text-white text-lg font-bold p-1">
+        ✕
+      </button>
+    </div>
+
+    <!-- Mensajes del Chat -->
+    <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3 bg-slate-50 text-xs">
+      <div class="bg-blue-50 border border-blue-100 text-slate-800 p-3 rounded-2xl rounded-tl-sm space-y-1">
+        <p class="font-bold text-blue-900">¡Hola! 🐾 Bienvenido a Big Pets® Colombia.</p>
+        <p>Soy tu asesor virtual. ¿Deseas comprar para tu mascota con precio de lanzamiento o solicitar cotización al por mayor para tu Pet Shop?</p>
+      </div>
+
+      <!-- Opciones Rápidas -->
+      <div id="chat-chips" class="flex flex-col gap-1.5 pt-1">
+        <button onclick="sendQuick('precios')" class="text-left bg-white border border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 p-2 rounded-xl text-slate-700 transition">
+          🛒 Precios de Lanzamiento al público
+        </button>
+        <button onclick="sendQuick('tiendas')" class="text-left bg-white border border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 p-2 rounded-xl text-slate-700 transition">
+          📦 Cotización Mayorista para Tiendas / Veterinarias
+        </button>
+        <button onclick="sendQuick('alergias')" class="text-left bg-white border border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 p-2 rounded-xl text-slate-700 transition">
+          🛡️ Beneficios contra alergias al pollo
+        </button>
+        <button onclick="sendQuick('dosis')" class="text-left bg-white border border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 p-2 rounded-xl text-slate-700 transition">
+          🥣 Porción recomendada para perro o gato
+        </button>
+        <button onclick="sendQuick('whatsapp')" class="text-left bg-emerald-50 border border-emerald-200 hover:bg-emerald-100 p-2 rounded-xl text-emerald-800 font-bold transition">
+          📲 Hablar con Victoria por WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- Barra de Entrada de Pregunta -->
+    <div class="p-3 bg-white border-t border-slate-200 flex gap-2">
+      <input id="chat-input" type="text" placeholder="Escribe tu consulta aquí..." onkeypress="if(event.key==='Enter') handleUserText()" class="flex-1 bg-slate-100 border border-slate-200 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-blue-600" />
+      <button onclick="handleUserText()" class="bg-blue-600 hover:bg-blue-500 text-white px-3 py-2 rounded-xl text-xs font-bold transition">
+        Enviar
+      </button>
+    </div>
+  </div>
+
+  <!-- Lógica Interactiva del Asistente Virtual -->
+  <script>
+    function toggleChat() {
+      const chatWin = document.getElementById('chat-window');
+      const toggleBtn = document.getElementById('chat-toggle-btn');
+      if (chatWin.classList.contains('hidden')) {
+        chatWin.classList.remove('hidden');
+        toggleBtn.classList.add('hidden');
+      } else {
+        chatWin.classList.add('hidden');
+        toggleBtn.classList.remove('hidden');
+      }
+    }
+
+    function addMessage(text, isUser = false) {
+      const box = document.getElementById('chat-messages');
+      const msgDiv = document.createElement('div');
+      if (isUser) {
+        msgDiv.className = 'bg-blue-600 text-white p-3 rounded-2xl rounded-tr-sm ml-6 space-y-1';
+        msgDiv.innerHTML = `<p>${text}</p>`;
+      } else {
+        msgDiv.className = 'bg-white border border-slate-200 text-slate-800 p-3 rounded-2xl rounded-tl-sm mr-6 shadow-sm space-y-1';
+        msgDiv.innerHTML = text;
+      }
+      box.appendChild(msgDiv);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function sendQuick(type) {
+      if (type === 'precios') {
+        addMessage('¿Cuáles son los precios de lanzamiento?', true);
+        setTimeout(() => {
+          addMessage(`
+            <p class="font-bold text-slate-900 mb-1">🔥 Tarifas Especiales de Lanzamiento al Público:</p>
+            <ul class="list-disc pl-4 space-y-1 text-slate-700">
+              <li><strong>🐱 Comida para Gatos (30g):</strong> <span class="line-through text-slate-400">$12.000</span> ➔ <strong class="text-rose-600">$8.000 COP</strong> (-33% OFF)</li>
+              <li><strong>🐶 Comida Perro (60 gr):</strong> <span class="line-through text-slate-400">$18.000</span> ➔ <strong class="text-blue-700">$14.000 COP</strong> (-22% OFF)</li>
+              <li><strong>🐶 Comida para Perros (100 gr):</strong> <span class="line-through text-slate-400">$25.000</span> ➔ <strong class="text-blue-700">$19.000 COP</strong> (-24% OFF)</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-slate-500">¿Deseas pedir alguna unidad con entrega rápida?</p>
+            <a href="https://wa.me/573183544095?text=Hola,%20quiero%20aprovechar%20los%20precios%20de%20lanzamiento%20de%20Big%20Pets" target="_blank" class="inline-block mt-1 bg-emerald-600 text-white px-3 py-1.5 rounded-lg font-bold text-[11px]">Pedir por WhatsApp</a>
+          `);
+        }, 300);
+      } else if (type === 'tiendas') {
+        addMessage('¿Cómo es la cotización mayorista para tiendas?', true);
+        setTimeout(() => {
+          addMessage(`
+            <p class="font-bold text-slate-900 mb-1">📦 Distribución Mayorista Oficial en Cajas Máster:</p>
+            <p class="text-slate-700 mb-2">Despachos a todo el país con <strong>Tarifa Promocional de Apertura</strong> y Kit de Degustación en mostrador:</p>
+            <ul class="list-disc pl-4 space-y-1 text-slate-700">
+              <li><strong>🐱 Gatos (30g):</strong> Caja Máster x 48 unidades</li>
+              <li><strong>🐶 Perros (60 gr):</strong> Caja Máster x 48 unidades</li>
+              <li><strong>🐶 Perros (100 gr):</strong> Caja Máster x 24 unidades</li>
+            </ul>
+            <p class="mt-2 text-slate-700">Para enviarte la <strong>cotización formal y lista de precios mayorista</strong> para tu establecimiento, escríbenos a WhatsApp indicándonos tu ciudad y tienda:</p>
+            <a href="https://wa.me/573183544095?text=%C2%A1Hola%20Victoria!%20Tengo%20un%20Pet%20Shop%20/%20Veterinaria%20y%20deseo%20cotizar%20la%20tarifa%20mayorista%20de%20apertura%20de%20Big%20Pets" target="_blank" class="inline-block mt-2 bg-blue-600 text-white px-3 py-1.5 rounded-lg font-bold text-[11px]">📲 Solicitar Cotización Mayorista</a>
+          `);
+        }, 300);
+      } else if (type === 'alergias') {
+        addMessage('¿Por qué es ideal para mascotas con alergias?', true);
+        setTimeout(() => {
+          addMessage(`
+            <p class="font-bold text-slate-900 mb-1">Proteína Marina Monoproteica:</p>
+            <p class="text-slate-700">A diferencia de la mayoría de snacks comerciales que contienen pollo o harinas de relleno (las mayores causas de alergias dérmicas y estomacales), Big Pets contiene <strong>únicamente camarón de mar seleccionado</strong>, libre de gluten y aditivos.</p>
+          `);
+        }, 300);
+      } else if (type === 'dosis') {
+        addMessage('¿Cuál es la dosis recomendada?', true);
+        setTimeout(() => {
+          addMessage(`
+            <p class="font-bold text-slate-900 mb-1">Guía diaria de consumo:</p>
+            <ul class="list-disc pl-4 space-y-1 text-slate-700">
+              <li><strong>Gatos:</strong> 2 a 4 camarones al día (entero o desmenuzado).</li>
+              <li><strong>Perros pequeños (&lt; 10 kg):</strong> 3 a 5 unidades diarias.</li>
+              <li><strong>Perros medianos y grandes:</strong> 6 a 10 unidades diarias.</li>
+            </ul>
+          `);
+        }, 300);
+      } else if (type === 'whatsapp') {
+        window.open('https://wa.me/573183544095?text=Hola%20Victoria,%20deseo%20atenci%C3%B3n%20personalizada%20sobre%20Big%20Pets', '_blank');
+      }
+    }
+
+    function handleUserText() {
+      const input = document.getElementById('chat-input');
+      const val = input.value.trim();
+      if (!val) return;
+      addMessage(val, true);
+      input.value = '';
+
+      const lower = val.toLowerCase();
+      setTimeout(() => {
+        if (lower.includes('mayor') || lower.includes('tienda') || lower.includes('pet shop') || lower.includes('caja') || lower.includes('distribui') || lower.includes('veterinaria') || lower.includes('cotiz')) {
+          sendQuick('tiendas');
+        } else if (lower.includes('precio') || lower.includes('vale') || lower.includes('cuesta') || lower.includes('costo') || lower.includes('cuanto') || lower.includes('lanzamiento')) {
+          sendQuick('precios');
+        } else if (lower.includes('alergia') || lower.includes('pollo') || lower.includes('pelo') || lower.includes('ingrediente')) {
+          sendQuick('alergias');
+        } else if (lower.includes('dosis') || lower.includes('comer') || lower.includes('cuanto dar') || lower.includes('porcion')) {
+          sendQuick('dosis');
+        } else {
+          addMessage(`
+            <p>Con gusto te atendemos de inmediato para resolver tu duda sobre <strong>"${val}"</strong>:</p>
+            <a href="https://wa.me/573183544095?text=${encodeURIComponent('Hola Victoria, tengo esta pregunta sobre Big Pets: ' + val)}" target="_blank" class="inline-block mt-2 bg-emerald-600 text-white px-3 py-1.5 rounded-lg font-bold text-[11px]">Hablar por WhatsApp (318 354 4095)</a>
+          `);
+        }
+      }, 400);
+    }
+  </script>
+</body>
+</html>
